@@ -1,20 +1,20 @@
 {
-  "name": "inform",
-  "package": "inform",
-  "version": "1.0.0",
-  "title": "مكتبة inform — مكتبة inform للغة APL للغة APL",
-  "description": "مكتبة inform للغة APL. كلمات عربية للغة APL تلف حزمة inform.",
-  "entry": "inform_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "inform"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "inform"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-inform"
+ "name": "inform",
+ "package": "inform",
+ "version": "1.0.0",
+ "title": "مكتبة inform للغة APL",
+ "description": "مكتبة inform للغة APL. كلمات عربية للغة APL تلف حزمة inform.",
+ "entry": "inform_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "inform"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "inform"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-inform"
 }
